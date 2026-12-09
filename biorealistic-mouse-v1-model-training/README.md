@@ -46,8 +46,8 @@ This model simulates a cortical column in mouse V1, processing visual inputs fro
 
 ### Prerequisites
 
-- Python 3.11+
-- CUDA 11.8 and cuDNN 8.8.0 (for GPU acceleration)
+- Python 3.9–3.11 (TensorFlow 2.14 does not support Python 3.12)
+- CUDA 11.8 and cuDNN 8.9.7 (for GPU acceleration)
 - LaTeX (optional, for high-quality plot rendering)
 
 ### Installation
@@ -60,8 +60,8 @@ cd oscillations-biorealistic-mouse-v1-model/biorealistic-mouse-v1-model-training
 
 2. Create the conda environment:
 ```bash
-conda env create -f environment.yml   # creates the tf215 environment
-conda activate tf215
+conda env create -f environment.yml   # creates the tf214 environment
+conda activate tf214
 ```
    or install the dependencies using pip:
 ```bash
@@ -183,7 +183,7 @@ The `Neuropixels_data` directory contains experimental recordings that the model
 ## Dependencies
 
 The model requires specific package versions. Key dependencies include:
-- TensorFlow 2.15.0
+- TensorFlow 2.14.0 (with CUDA 11.8 and cuDNN 8.9.7)
 - NumPy 1.23.5
 - BMTK 1.0.8+ (Brain Modeling Toolkit)
 - See `requirements.txt` for the complete list
