@@ -1,16 +1,18 @@
-name: tf215
+name: tf214
 channels:
     - conda-forge
     - defaults
-dependencies:    
+dependencies:
+    - python=3.11
     - pandas
     - matplotlib
-    - tensorflow-gpu
+    - tensorflow-gpu=2.14.0
+    - cuda-version=11.8
+    - cudatoolkit=11.8
+    - cudnn=8.9.7
     - tensorboard
-    - cudtoolkit
-    - cudtoolkit-dev
     - numba
-    - numpy
+    - numpy=1.23.5
     - h5py
     - memory_profiler
     - pympler

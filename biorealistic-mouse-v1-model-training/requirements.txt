@@ -1,5 +1,5 @@
 # Core dependencies
-tensorflow==2.15.0
+tensorflow==2.14.0
 numpy==1.23.5
 pandas>=2.2.0
 matplotlib>=3.8.2
@@ -32,8 +32,8 @@ jupyter>=1.0.0
 
 # Optional dependencies that may be useful
 # Uncomment if needed
-# tensorboard>=2.15.0
+# tensorboard>=2.14.0
 
 # CUDA requirements
-# The model is tested with CUDA 11.8 and cuDNN 8.8.0
+# The model is tested with TensorFlow 2.14.0, CUDA 11.8 and cuDNN 8.9.7
 # Make sure your system has compatible CUDA drivers installed
